@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "213891203441",
+    "firebase_url": "https://aplikacijadogotki1-default-rtdb.firebaseio.com",
+    "project_id": "aplikacijadogotki1",
+    "storage_bucket": "aplikacijadogotki1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213891203441:android:2a9c938aaa7efe257c76d0",
+        "android_client_info": {
+          "package_name": "com.example.untitled"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDcMmJi4y47H4Rwua58oUP1nyt8PfgwkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
